@@ -1,72 +1,116 @@
-import React from 'react';
+import React from "react";
 
-function Page() {
+const Page = () => {
   return (
-    <div style={{ width: '600px', border: '1px solid black', padding: '10px', display: 'flex', flexDirection: 'column', gap: '5px' }}>
-      
+    <div className="w-\[600px] border border-black p-3 flex flex-col gap-2">
+
       {/* Name */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }} htmlFor="name">Name</label>
-        <input style={{ flex: 1, padding: '5px' }} type="text" id="name" placeholder="Enter Name:" />
+      <div className="flex items-center gap-3">
+        <label htmlFor="name" className="w-\[150px] border border-black p-1">
+          Name
+        </label>
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter Name:"
+          className="flex-1 p-1 border border-gray-400"
+        />
       </div>
 
       {/* Email */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }} htmlFor="email">Email</label>
-        <input style={{ flex: 1, padding: '5px' }} type="email" id="email" placeholder="Enter Email:" />
+      <div className="flex items-center gap-3">
+        <label htmlFor="email" className="w-\[150px] border border-black p-1">
+          Email
+        </label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter Email:"
+          className="flex-1 p-1 border border-gray-400"
+        />
       </div>
 
       {/* Mobile Number */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }} htmlFor="mobile">Mobile Number</label>
-        <input style={{ flex: 1, padding: '5px' }} type="tel" id="mobile" placeholder="Enter Mobile Number:" />
+      <div className="flex items-center gap-3">
+        <label htmlFor="mobile" className="w-\[150px] border border-black p-1">
+          Mobile Number
+        </label>
+        <input
+          type="tel"
+          id="mobile"
+          placeholder="Enter Mobile Number:"
+          className="flex-1 p-1 border border-gray-400"
+        />
       </div>
 
       {/* Arrival Date */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }} htmlFor="arrival">Arrival Date</label>
-        <input style={{ flex: 1, padding: '5px' }} type="date" id="arrival" />
+      <div className="flex items-center gap-3">
+        <label htmlFor="arrival" className="w-\[150px] border border-black p-1">
+          Arrival Date
+        </label>
+        <input
+          type="date"
+          id="arrival"
+          className="flex-1 p-1 border border-gray-400"
+        />
       </div>
 
       {/* Room Types */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }} htmlFor="room">Room Types</label>
-        <select style={{ flex: 1, padding: '5px' }} id="room">
+      <div className="flex items-center gap-3">
+        <label htmlFor="room" className="w-\[150px] border border-black p-1">
+          Room Types
+        </label>
+        <select
+          id="room"
+          className="flex-1 p-1 border border-gray-400"
+        >
           <option value="single">Single</option>
           <option value="double">Double</option>
         </select>
       </div>
 
       {/* Preferences */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }}>Preferences</label>
-        <div style={{ display: 'flex', gap: '10px' }}>
+      <div className="flex items-center gap-3">
+        <label className="w-\[150px] border border-black p-1">
+          Preferences
+        </label>
+        <div className="flex gap-3 items-center">
           <label htmlFor="smoking">Non Smoking</label>
-          <input type="checkbox" id="smoking" name="preferences" value="non-smoking" />
+          <input type="checkbox" id="smoking" />
+
           <label htmlFor="internet">Internet</label>
-          <input type="checkbox" id="internet" name="preferences" value="internet" />
-          <label htmlFor="firm-mattress">Firm Mattress</label>
-          <input type="checkbox" id="firm-mattress" name="preferences" value="firm-mattress" />
+          <input type="checkbox" id="internet" />
+
+          <label htmlFor="firm">Firm Mattress</label>
+          <input type="checkbox" id="firm" />
         </div>
       </div>
 
       {/* Mode of Payment */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <label style={{ width: '150px', border: '1px solid black', padding: '5px' }} htmlFor="payment">Mode of Payment</label>
-        <select style={{ flex: 1, padding: '5px' }} id="payment">
-          <option value="credit-card">Credit Card</option>
-          <option value="paypak-card">PayPak Card</option>
-          <option value="master-card">Master Card</option>
+      <div className="flex items-center gap-3">
+        <label htmlFor="payment" className="w-\[150px] border border-black p-1">
+          Mode of Payment
+        </label>
+        <select
+          id="payment"
+          className="flex-1 p-1 border border-gray-400"
+        >
+          <option value="credit">Credit Card</option>
+          <option value="paypak">PayPak Card</option>
+          <option value="master">Master Card</option>
           <option value="cash">Cash</option>
         </select>
       </div>
 
       {/* Submit Button */}
-      <div style={{ textAlign: 'center', marginTop: '10px' }}>
-        <button style={{ width: '100%', padding: '10px' }}>Submit</button>
+      <div className="mt-3 text-center">
+        <button className="w-full p-2 border border-black bg-gray-200 hover:bg-gray-300">
+          Submit
+        </button>
       </div>
+
     </div>
   );
-}
+};
 
 export default Page;
